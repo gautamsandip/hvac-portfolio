@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandip Gautam HVAC portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of a mechanical engineer looking for HVAC roles. An animated air handler links each part to one of six engineering projects, each translated into HVAC terms, with small interactive demos for control loops, fan speed, airflow, trend data and altitude. Navy, teal and white engineering style; also a CV or resume site.">
+<meta name="description" content="Sandip Gautam, mechanical engineer for HVAC and thermal-fluid systems. Six projects, each explained in HVAC terms.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1c29);--ink:light-dark(#1b2a35,#e4edf2);--head:light-dark(#14324a,#fff);--mid:light-dark(#52606a,#a3b6c2);--teal:light-dark(#0b7285,#5cc0d0);--warm:light-dark(#c2541b,#f08a55);--pale:light-dark(#eaf3f5,#142c3d);--line:light-dark(#c9d6dc,#2f4a5c);--navy:#14324a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0}ol,ul{list-style:none}h1,h2{color:var(--head);line-height:1.05;letter-spacing:-.015em;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,48px);font-weight:700}h3{font-size:20px;line-height:1.25;color:var(--teal);font-weight:600}
+a{color:var(--teal)}:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px,calc(50vw - 600px))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#14324a;color:#fff;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,18px,calc(50vw - 600px))}
+nav a{flex:none;color:#cfe0e8;text-decoration:none;padding:14px 10px;font-size:15px;border-bottom:3px solid transparent}nav a:first-child{color:#fff;font-weight:700;padding-left:0;margin-right:auto}nav a.on{color:#fff;border-color:#5cc0d0}nav a:hover{color:#fff}
+.hero{background:linear-gradient(#14324a,#0d5063);color:#fff;padding-block:clamp(28px,4vw,56px) clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 48px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(40px,5.2vw,52px)}.hero h1+p{font-size:22px;line-height:1.3;color:#9fdbe5;margin:12px 0 18px}.hero .say{color:#e3eef2;max-width:56ch}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.go a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:4px;text-decoration:none;font-weight:600;color:#fff;border:1.5px solid #7fb4c2}.go a:first-child{background:#fff;color:#14324a;border-color:#fff}
+#ahu{width:100%;height:auto;display:block}#ahu text{font:600 21px "Inter Tight",Arial,sans-serif;fill:#fff}#ahu .n{fill:#14324a;font-size:20px;text-anchor:middle}#ahu a{cursor:pointer}#ahu a circle{fill:#fff;transition:fill .2s}#ahu a:hover circle{fill:#9fdbe5}
+.spin{animation:spin 1.6s linear infinite;transform-origin:390px 125px}@keyframes spin{to{transform:rotate(360deg)}}
+.wire{stroke-dasharray:5 6;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-22}}
+.parts{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 18px}.parts a{display:flex;gap:10px;color:#fff;text-decoration:none;padding:10px 0;border-top:1.5px solid #ffffff55;height:100%;font-weight:600;line-height:1.3;transition:border-color .2s}.parts a:hover{border-color:#fff}.parts b{flex:none;width:24px;height:24px;border-radius:50%;background:#fff;color:#14324a;text-align:center;font-size:14px;line-height:24px}.parts small{display:block;font-weight:400;font-size:14px;color:#c4dbe3}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}#ahu text{font-size:28px}#ahu .n{font-size:26px}.hero{gap:24px}}
+</style>
+<nav aria-label="Sections"><a href="#top">Sandip Gautam</a><a href="#chamber">Chamber</a><a href="#compressor">Compressor</a><a href="#piv">PIV</a><a href="#research">Research</a><a href="#uav">UAV</a><a href="#daq">DAQ</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="band hero" id="top">
+<div><h1>Sandip Gautam</h1><p>Mechanical engineer for HVAC and thermal-fluid systems</p>
+<p class="say">I design, simulate and test systems that move air, water and heat. My projects come from aerospace and fluid mechanics research, and they rest on the same physics as HVAC: fans, heat transfer, pressure, controls and measurement.</p>
+<div class="go"><a href="#contact">Get in touch</a><a href="https://sandipgtm.com.np/cv/Resume.pdf">Resume (PDF)</a></div></div>
+<svg id="ahu" viewBox="0 0 720 560" role="group" aria-label="Air handler supplying a room. Each numbered part links to a project.">
+<defs><linearGradient id="met" x2="0" y2="1"><stop stop-color="#33627a"/><stop offset="1" stop-color="#224a60"/></linearGradient><linearGradient id="rm" x2="0" y2="1"><stop stop-color="#0f3f55"/><stop offset="1" stop-color="#17586c"/></linearGradient></defs>
+<path d="M20 330h680v210H20z" fill="url(#rm)" stroke="#8fc3d0" stroke-width="3"/><path d="M20 522h680v18H20z" fill="#0b3243"/>
+<path d="M36 208h50v122H36z" fill="url(#met)" stroke="#8fc3d0" stroke-width="2.5"/>
+<path d="M488 90h120a40 40 0 0 1 40 40v200h-76V166h-84z" fill="url(#met)" stroke="#8fc3d0" stroke-width="2.5"/>
+<path d="M20 40h470v170H20z" fill="url(#met)" stroke="#8fc3d0" stroke-width="3"/><path d="M23 43h464v8H23z" fill="#5b8ea3"/>
+<path d="M20 74h14M20 94h14M20 114h14M20 134h14M20 154h14M20 174h14" stroke="#cfe6ec" stroke-width="5"/>
+<path d="M112 58l14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14" fill="none" stroke="#cfe6ec" stroke-width="4"/>
+<path d="M172 60v130a9 9 0 0 0 18 0V60a9 9 0 0 1 18 0v140" fill="none" stroke="#6fc3ee" stroke-width="7"/>
+<path d="M242 60v130a9 9 0 0 0 18 0V60a9 9 0 0 1 18 0v140" fill="none" stroke="#f08a55" stroke-width="7"/>
+<circle cx="390" cy="125" r="70" fill="#17384b" stroke="#8fc3d0" stroke-width="3"/>
+<g id="pts"></g>
+<g class="spin" fill="#dcecf1"><path id="bl" d="M390 125c-6-26 4-48 24-60 12 20 6 44-14 62z"/><use href="#bl" transform="rotate(60 390 125)"/><use href="#bl" transform="rotate(120 390 125)"/><use href="#bl" transform="rotate(180 390 125)"/><use href="#bl" transform="rotate(240 390 125)"/><use href="#bl" transform="rotate(300 390 125)"/><circle cx="390" cy="125" r="13" fill="#8fb3c1"/></g>
+<path d="M568 326h84l12 14H556z" fill="#dcecf1"/>
+<g class="wire" fill="none" stroke="#9fdbe5" stroke-width="2.5"><path d="M225 236v-22"/><path d="M390 270V210"/><path d="M364 280h166V168"/></g>
+<path d="M150 238h214v74H150z" fill="#092635" stroke="#8fc3d0" stroke-width="2.5"/><path d="M162 275h190" stroke="#2f5d72" stroke-width="1.5"/><path id="scr" fill="none" stroke="#9fdbe5" stroke-width="3"/>
+<path d="M526 130h8v38h-8z" fill="#fff"/>
+<g fill="#cfe0e8"><circle cx="318" cy="420" r="15"/><path d="M296 482v-20q0-22 22-22t22 22v20zM296 478h64v14h-14v30h-12v-30h-38z"/></g><path d="M366 462h120v8H366zM376 470h7v52h-7zM470 470h7v52h-7zM410 424h52v32h-52zM432 456h8v6h-8z" fill="#7fa7b6"/>
+<g><a href="#chamber" aria-label="Coils: thermal vacuum chamber"><circle cx="225" cy="24" r="19"/><text class="n" x="225" y="32">1</text><text x="252" y="32">Coils</text></a>
+<a href="#compressor" aria-label="Fan: axial compressor"><circle cx="390" cy="24" r="19"/><text class="n" x="390" y="32">2</text><text x="417" y="32">Fan</text></a>
+<a href="#piv" aria-label="Room airflow: PIV facility"><circle cx="668" cy="372" r="19"/><text class="n" x="668" y="380">3</text></a>
+<a href="#research" aria-label="Trend data: vortex research"><circle cx="150" cy="238" r="19"/><text class="n" x="150" y="246">4</text></a>
+<a href="#uav" aria-label="Room loads: UAV"><circle cx="262" cy="420" r="19"/><text class="n" x="262" y="428">5</text></a>
+<a href="#daq" aria-label="Duct sensor: lift measurement"><circle cx="530" cy="66" r="19"/><text class="n" x="530" y="74">6</text><text x="557" y="74">Sensor</text></a></g>
+</svg>
+<ol class="parts"><li><a href="#chamber"><b>1</b><span>Coils<small>Thermal vacuum chamber</small></span></a></li><li><a href="#compressor"><b>2</b><span>Fan<small>Axial flow compressor stage</small></span></a></li><li><a href="#piv"><b>3</b><span>Room airflow<small>PIV flow measurement facility</small></span></a></li><li><a href="#research"><b>4</b><span>Trend data<small>Vortex and free-surface research</small></span></a></li><li><a href="#uav"><b>5</b><span>Room loads<small>Bijuli, a powerline inspection UAV</small></span></a></li><li><a href="#daq"><b>6</b><span>Duct sensor<small>Lift measurement with data acquisition</small></span></a></li></ol></header>
+<style>
+.about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;padding-block:clamp(40px,5vw,72px)}.about dl div{padding:12px 0;border-bottom:1px solid var(--line)}.about dt,.project dt{font-weight:600;color:var(--head)}.about dd{color:var(--mid)}
+.about h2{font-size:32px;margin-bottom:14px}.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.roles li{background:var(--pale);padding:8px 14px;border-radius:4px;color:var(--head);font-weight:500}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about"><div><h2>Background</h2><dl><div><dt>FE Mechanical exam: passed</dt><dd>First exam on the path to PE licensure</dd></div><div><dt>M.S. Mechanical Engineering</dt><dd>University of New Hampshire, Aug 2024 to present</dd></div><div><dt>B.Eng. Aerospace Engineering</dt><dd>Tribhuvan University, Nepal, 2018 to 2023</dd></div></dl></div>
+<div><h2>Roles I am looking for</h2><p>Entry-level positions where airflow, heat transfer and testing matter.</p><ul class="roles"><li>HVAC design engineer</li><li>Equipment or product engineer</li><li>Airside test engineer</li><li>CFD or thermal engineer</li><li>Commissioning engineer</li><li>Applications engineer</li></ul></div></section>
+<style>
+.project{border-top:1px solid var(--line);display:grid;gap:28px}.project .meta{color:var(--mid);margin:12px 0 16px}.lead{font-size:clamp(19px,2vw,22px);line-height:1.42;max-width:64ch;color:var(--head)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;align-items:start}.solo{grid-template-columns:minmax(0,1fr)}.solo dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}.project dl div{padding:11px 0;border-bottom:1px solid var(--line)}
+.lab{background:var(--pale);border-radius:6px;padding:22px;position:sticky;top:76px}.lab svg,.lab canvas{display:block;width:100%;margin:14px 0}.plot{height:230px}.plot text{font:14px "Inter Tight",Arial,sans-serif;fill:var(--mid)}canvas{height:230px;border-radius:4px;background:#0a2231}
+label{display:flex;justify-content:space-between;gap:12px;font-weight:500}output{font-weight:700;color:var(--head);white-space:nowrap}input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--teal);cursor:pointer}
+button{font:600 16px "Inter Tight",Arial,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--teal);background:none;color:var(--teal);border-radius:4px;cursor:pointer}button:hover{background:var(--teal);color:var(--bg)}.note{font-size:14px;color:var(--mid);margin-top:12px}.lab .say{font-weight:500;min-height:3.1em}
+.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px;line-height:1.3;color:var(--mid)}.read.two{grid-template-columns:repeat(2,minmax(0,1fr))}.read b{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--head);font-variant-numeric:tabular-nums;line-height:1.2}
+.far{fill:light-dark(#bcd5dd,#23475b)}.near{fill:#0b7285}.b{fill:#fff;stroke:#14324a;stroke-width:2}.w{fill:#14324a}.plane{fill:var(--warm);animation:fly 14s linear infinite;transform:translate(210px,24px)}@keyframes fly{from{transform:translate(500px,44px)}to{transform:translate(-80px,14px)}}
+.keys{display:flex;gap:22px;font-size:15px;margin-top:-14px}.keys span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-2px;background:var(--navy);border:1.5px solid light-dark(#14324a,#6f93a6)}.keys span+span::before{background:var(--teal);border-color:var(--teal)}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px}.chain li{display:grid;grid-template-rows:1fr 1fr;gap:14px;position:relative}.chain span{display:grid;place-items:center;text-align:center;min-height:68px;padding:8px;border-radius:4px;font-size:15px;line-height:1.25;font-weight:500;background:var(--navy);color:#fff;border:1.5px solid light-dark(#14324a,#6f93a6);animation:lit 6s calc(var(--i)*1.2s) infinite}.chain span+span{background:var(--pale);color:var(--head);border-color:var(--teal)}
+@keyframes lit{0%,18%,100%{transform:none;box-shadow:none}6%{transform:translateY(-5px);box-shadow:0 0 0 3px var(--warm)}}
+.chain li+li::before,.chain li+li::after{content:"";position:absolute;left:-19px;width:9px;height:9px;border:solid var(--teal);border-width:2.5px 2.5px 0 0;transform:rotate(45deg);top:calc(25% - 8px)}.chain li+li::after{top:calc(75% - 2px)}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th{text-align:left;color:var(--head);border-block:2px solid var(--head);padding:10px 24px 10px 0}th+th{color:var(--teal)}td{vertical-align:top;padding:12px 24px 12px 0;border-bottom:1px solid var(--line)}tbody tr{transition:background .2s}tbody tr:hover{background:var(--pale)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.gal a{color:var(--mid);text-decoration:none;font-size:15px}.gal img{display:block;width:100%;height:210px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:4px;margin-bottom:8px;transition:transform .25s}.gal a:hover img{transform:translateY(-4px)}.gal .off{border:1.5px dashed var(--line);border-radius:4px;padding:16px}.gal .off span::after{content:"View image";display:block;color:var(--teal);font-weight:600;text-decoration:underline}
+.can{background:light-dark(#0b7285,#0d5063);color:#fff;border-radius:6px;padding:clamp(20px,3vw,32px)}.can h3{color:#fff;margin-bottom:8px}.can p{font-size:clamp(18px,1.8vw,20px);line-height:1.45;max-width:78ch}
+@media(max-width:820px){.cols,.solo dl{grid-template-columns:minmax(0,1fr)}.lab{position:static}.chain{grid-template-columns:minmax(0,1fr);gap:20px}.chain li{grid-template:auto/1fr 1fr;gap:10px}.chain li+li::before,.chain li+li::after{top:-17px;left:calc(25% - 7px);transform:rotate(135deg)}.chain li+li::after{left:calc(75% - 2px)}}
+@media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}td,th{padding-right:14px;font-size:15.5px}.lab{padding:18px 16px}}
+</style>
+<main>
+<section class="band project" id="chamber">
+<header><h2>Thermal vacuum chamber</h2><p class="meta">Aerospace Engineering Intern, Antarikchya Pratisthan, Kathmandu. Oct to Dec 2022. ANSYS, CATIA.</p><p class="lead">A sealed chamber that heats and cools a small satellite on command. In HVAC terms, it is a conditioned space with a heating source, a cooling source, sensors and a controller.</p></header>
+<div class="cols"><div><p>I contributed to the preliminary design of a chamber for testing CubeSats up to 6U.</p><dl><div><dt>Target range</dt><dd>&minus;100 to 220&nbsp;&deg;F at about 10<sup>&minus;4</sup> torr.</dd></div><div><dt>Heating</dt><dd>Three 475 W strip heaters on a copper platen, with K-type thermocouples and a proposed closed-loop control strategy.</dd></div><div><dt>Cooling</dt><dd>Liquid nitrogen circulating through an aluminum shroud, 350 mm radius and 850 mm long. Helical and circular pipe layouts were compared; circular was easier to build.</dd></div><div><dt>Vessel</dt><dd>900 by 900 mm, 304 stainless steel, designed to ASME Section VIII. FEA of three head shapes led to a tori-spherical head at 144 MPa peak stress.</dd></div><div><dt>Thermal result</dt><dd>The steady-state model reached 46 &deg;C (115 &deg;F) at the satellite surface.</dd></div></dl></div><div class="lab"><h3>Try it: hold a temperature</h3><svg class="plot" id="loop" role="img" aria-label="Supply air temperature following its setpoint"></svg>
+ <label for="sp">Supply air setpoint <output id="spo">60 °F</output></label><input type="range" id="sp" min="52" max="75" value="60">
+ <button id="gust" type="button">Add a gust of hot outdoor air</button><p class="note">Simplified simulation of a PI control loop, not project data.</p></div></div>
+<h3>The same control loop, two systems</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain closed"><li style="--i:0"><span>Target satellite temperature</span><span>Supply air setpoint</span></li><li style="--i:1"><span>Temperature controller</span><span>DDC controller</span></li><li style="--i:2"><span>Strip heaters, LN2 flow</span><span>Heating and cooling coil valves</span></li><li style="--i:3"><span>Platen and shroud</span><span>Coils and airstream</span></li><li style="--i:4"><span>K-type thermocouple</span><span>Duct temperature sensor</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Worked on an electric heating design, 1,425 W total</td><td>Electric reheat and duct heaters. In HVAC terms this is about 4,860 Btu/h, enough to warm 225 CFM by 20 &deg;F</td></tr>
+<tr><td>Compared cooling pipe layouts</td><td>Coil circuiting, radiant panels, chilled water piping layout</td></tr>
+<tr><td>Modeled conduction and radiation together in ANSYS</td><td>Envelope heat gain and radiant systems</td></tr>
+<tr><td>Planned pumps, gauges and isolation valves for deep vacuum</td><td>Refrigerant circuit evacuation and leak checking, commonly pulled to about 500 microns (0.5 torr)</td></tr>
+<tr><td>Applied the ASME pressure vessel code</td><td>Codes for chillers, receivers and piping</td></tr>
+</tbody></table>
+<div class="gal"><a href="https://sandipgtm.com.np/images/uploads/projects/TVC/heating_cooling_cad.png"><img src="https://sandipgtm.com.np/images/uploads/projects/TVC/heating_cooling_cad.png" alt="" loading="lazy"><span>Heating and cooling shroud, CAD model</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/TVC/FEA_analysis.png"><img src="https://sandipgtm.com.np/images/uploads/projects/TVC/FEA_analysis.png" alt="" loading="lazy"><span>Vessel stress under external pressure, FEA</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/TVC/cad_tvc.png"><img src="https://sandipgtm.com.np/images/uploads/projects/TVC/cad_tvc.png" alt="" loading="lazy"><span>Pressure vessel, CAD model</span></a></div>
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Size heating and cooling components from an energy balance, check them with a thermal model, lay out the parts in CAD, and write down the control sequence and sensor locations.</p></div>
+</section>
+<section class="band project" id="compressor">
+<header><h2>Axial flow compressor stage</h2><p class="meta">Design project. Aug to Nov 2021. Python, CATIA, ANSYS TurboGrid, ANSYS CFX.</p><p class="lead">A rotating blade row that moves air and raises its pressure. A vane-axial fan in an air handler works on the same principle, at much lower pressure.</p></header>
+<div class="cols"><div><p>A single stage designed from a blank page to a CFD-tested blade.</p><dl><div><dt>Target</dt><dd>8.2 kg/s of air at a pressure ratio of 1.2.</dd></div><div><dt>Sizing</dt><dd>A Python solver for the velocity triangles, then blade twist from hub to tip using free vortex theory.</dd></div><div><dt>Geometry</dt><dd>Rotor and stator blades built in CATIA. Tip radius 0.2 m, speed about 11,464 rpm.</dd></div><div><dt>CFD</dt><dd>496,000-node structured mesh with a mesh independence study, run steady and transient with the SST k&ndash;&omega; model.</dd></div><div><dt>Result</dt><dd>Pressure ratio 1.12 and about 78% isentropic efficiency in steady CFD; 1.13 to 1.17 in transient CFD. This was the first pass, before any blade optimization.</dd></div><div><dt>Finding</dt><dd>Secondary flows and passage vortices formed near the end walls, a known source of pressure loss.</dd></div></dl></div><div class="lab"><h3>Try it: slow the fan down</h3><svg class="plot" id="fan" role="img" aria-label="Fan curve and duct system curve with the operating point"></svg>
+ <label for="rpm">Fan speed <output id="rpmo">80%</output></label><input type="range" id="rpm" min="50" max="100" value="80">
+ <div class="read"><p><b id="fq"></b>airflow</p><p><b id="fp"></b>pressure</p><p><b id="fw"></b>brake horsepower</p></div>
+ <p class="note">Generic fan and system curves with no fixed static pressure setpoint. Example fan: 10,000 CFM at 4 in. w.g., 65% efficient. At full speed it warms the air about 2.3 °F, and that heat belongs in the cooling load.</p></div></div>
+<h3>From blade design to fan selection</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain"><li style="--i:0"><span>Flow and pressure target</span><span>CFM and static pressure</span></li><li style="--i:1"><span>Velocity triangles in Python</span><span>Fan type and wheel size</span></li><li style="--i:2"><span>Blade geometry in CATIA</span><span>Fan and plenum layout</span></li><li style="--i:3"><span>CFX, steady and transient</span><span>Fan curve and system curve</span></li><li style="--i:4"><span>Efficiency against target</span><span>bhp and operating cost</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Set flow and pressure targets, then sized the stage</td><td>Fan selection. In HVAC terms the design flow is about 14,400 CFM of standard air, similar to a mid-size air handler</td></tr>
+<tr><td>Calculated efficiency and compared it with the target</td><td>Reading fan curves, comparing bhp and operating cost</td></tr>
+<tr><td>Identified secondary flow near the end walls</td><td>System effect, poor inlet conditions, duct fitting losses</td></tr>
+<tr><td>Ran a mesh independence study</td><td>CFD of plenums, coils and diffusers that a reviewer can trust</td></tr>
+</tbody></table>
+<div class="gal"><a href="https://sandipgtm.com.np/images/uploads/projects/compressor/compressor_cover.png"><img src="https://sandipgtm.com.np/images/uploads/projects/compressor/compressor_cover.png" alt="" loading="lazy"><span>Compressor stage</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/compressor/velocity_contour.png"><img src="https://sandipgtm.com.np/images/uploads/projects/compressor/velocity_contour.png" alt="" loading="lazy"><span>Velocity through rotor and stator, CFX</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/compressor/streamlines.png"><img src="https://sandipgtm.com.np/images/uploads/projects/compressor/streamlines.png" alt="" loading="lazy"><span>Secondary flow near the end walls</span></a></div>
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Select and compare fans, calculate brake horsepower and fan heat, estimate VFD savings, and use CFD to find where an air handler or duct section is losing pressure.</p></div>
+</section>
+<section class="band project" id="piv">
+<header><h2>PIV flow measurement facility</h2><p class="meta">Bachelor thesis, Tribhuvan University. Jun 2022 to Mar 2023. CATIA, FEA, MATLAB PIVlab, ANSYS Fluent.</p><p class="lead">A test rig that makes flow visible and measures its speed across a whole plane. The same method is used to study diffusers, room air movement and airflow around coils.</p></header>
+<div class="cols"><div><p>A low-speed flow test facility, designed, built and compared with CFD.</p><dl><div><dt>Rig</dt><dd>2 m glass water tank with a rigid frame and a motorized gantry. FEA under water load set the glass at 10 mm, with a safety factor of about 15.</dd></div><div><dt>Motion</dt><dd>Stepper motor with an ESP8266 controller for repeatable speed.</dd></div><div><dt>Measurement</dt><dd>Laser light sheet, glass tracer particles under 190 &micro;m, and a high-speed camera at 100 fps.</dd></div><div><dt>Processing</dt><dd>Image cleanup and cross-correlation in PIVlab, then removal of bad vectors.</dd></div><div><dt>Tests</dt><dd>Airfoil and flat plate, Reynolds number 2,000 to 10,000, blockage below 5%.</dd></div><div><dt>Result</dt><dd>Flow separation and vortex shedding were captured, in qualitative agreement with ANSYS Fluent.</dd></div></dl></div><div class="lab"><h3>Try it: air over a tilted plate</h3><canvas id="flow" role="img" aria-label="Tracer particles passing a tilted plate and rolling into vortices behind it"></canvas>
+ <label for="v">Air speed over a 6 in. plate <output id="vo">100 fpm</output></label><input type="range" id="v" min="20" max="300" step="5" value="100">
+ <div class="read two"><p><b id="re"></b>Reynolds number</p><p><b id="rr"></b>of the range I tested</p></div>
+ <p class="note">Illustration of tracer motion, not measured data.</p></div></div>
+<h3>From lab measurement to airflow testing</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain"><li style="--i:0"><span>Set speed and blockage limit</span><span>Set fan speed and damper position</span></li><li style="--i:1"><span>Seed and light the flow</span><span>Choose traverse points and sensors</span></li><li style="--i:2"><span>Record at 100 fps</span><span>Log velocity and pressure</span></li><li style="--i:3"><span>Remove bad vectors</span><span>Reject bad readings</span></li><li style="--i:4"><span>Compare with Fluent</span><span>Compare with design CFM</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Measured slow, separating flow at Re 2,000 to 10,000</td><td>Room air distribution. In HVAC terms, the same range is about 40 to 200 fpm of air over a 6 in. surface, typical of air in and near occupied zones</td></tr>
+<tr><td>Observed where flow separates and sheds vortices</td><td>Diffuser throw, damper noise, elbows and transitions, coil face velocity</td></tr>
+<tr><td>Kept blockage low and listed error sources</td><td>Good traverse locations and honest uncertainty in TAB reports</td></tr>
+<tr><td>Built the frame, drive and controls</td><td>Test stands for fans, coils, VAV boxes and filters</td></tr>
+<tr><td>Compared CFD with measurement</td><td>Checking a CFD model before using it for design</td></tr>
+</tbody></table>
+<div class="gal"><a href="https://sandipgtm.com.np/images/uploads/projects/PIV/assembly.png"><img src="https://sandipgtm.com.np/images/uploads/projects/PIV/assembly.png" alt="" loading="lazy"><span>Frame and gantry, CAD assembly</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/PIV/flat_plate.png"><img src="https://sandipgtm.com.np/images/uploads/projects/PIV/flat_plate.png" alt="" loading="lazy"><span>Measured velocity and vorticity, flat plate at 12&deg;</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/PIV/FEA.png"><img src="https://sandipgtm.com.np/images/uploads/projects/PIV/FEA.png" alt="" loading="lazy"><span>Tank stress and deformation, FEA</span></a></div>
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Plan an airflow test, build the rig, collect and clean the data, and compare it with design values or CFD. I can also explain why a diffuser or duct section is not performing as expected.</p></div>
+</section>
+<section class="band project" id="research">
+<header><h2>Vortex and free-surface research</h2><p class="meta">Graduate Research Assistant, University of New Hampshire. Aug 2024 to present. SolidWorks, PIV, schlieren, MATLAB.</p><p class="lead">Research funded by the Air Force Office of Scientific Research on what a water surface reveals about the flow beneath it. The HVAC parallel is diagnosing a hidden problem from the signals you can measure.</p></header>
+<div class="cols"><div><dl><div><dt>Design and build</dt><dd>Experimental flow systems designed in SolidWorks, including procurement and fabrication.</dd></div><div><dt>Measure</dt><dd>Velocity below the surface with PIV, and surface shape with synthetic schlieren. I also use flow visualization and thermal imaging.</dd></div><div><dt>Analyze</dt><dd>MATLAB tools for optical flow, velocity reconstruction and large datasets. Methods include POD and SPOD, which pull the dominant patterns out of noisy data.</dd></div><div><dt>Communicate</dt><dd>Weekly reports to my supervisor, technical documentation, and a poster at the Young Coastal Scientists and Engineers Conference &ndash; Americas 2026.</dd></div></dl></div><div class="lab"><h3>Try it: find the fault in the noise</h3><svg class="plot" id="trend" role="img" aria-label="Noisy temperature trend with a smoothed line on top"></svg>
+ <label for="win">Readings averaged <output id="wino">1</output></label><input type="range" id="win" min="1" max="21" step="2" value="1">
+ <p id="tell" class="say" aria-live="polite"></p><p class="note">Made-up trend data, for illustration.</p></div></div>
+<h3>From surface signals to building diagnostics</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain"><li style="--i:0"><span>Vortex pair under the surface</span><span>Fault inside the system</span></li><li style="--i:1"><span>Surface ripples and velocity images</span><span>Temperature, pressure and power trends</span></li><li style="--i:2"><span>Filter and reconstruct</span><span>Clean BAS trend data</span></li><li style="--i:3"><span>POD and SPOD find main patterns</span><span>Find the repeating fault pattern</span></li><li style="--i:4"><span>Link surface to flow below</span><span>Name the cause and the fix</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Large dataset analysis in MATLAB</td><td>BAS trend review, fault detection, energy model calibration</td></tr>
+<tr><td>Thermal imaging and schlieren</td><td>Finding insulation gaps, air leaks, and hot or cold jets from equipment</td></tr>
+<tr><td>Design, procurement and fabrication of test systems</td><td>Equipment prototypes, vendor coordination, bills of materials</td></tr>
+<tr><td>Weekly reporting and test campaign planning</td><td>Commissioning plans, issue logs, client updates</td></tr>
+</tbody></table>
+
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Take months of building or test data and find what is wrong: simultaneous heating and cooling, a stuck valve, a hunting control loop, or a sensor that has drifted. Then write it up so the owner can act on it.</p></div>
+</section>
+<section class="band project" id="uav">
+<header><h2>Bijuli, a powerline inspection UAV</h2><p class="meta">Aircraft design project. Jun 2022 to Jan 2023. XFLR5, X-Plane.</p><p class="lead">A battery-powered aircraft designed around a mission in mountain terrain. HVAC design follows the same path: start with what the client needs, then size, check and evaluate.</p></header>
+<div class="cols"><div><p>Conceptual design, aerodynamic analysis and performance evaluation.</p><dl><div><dt>Requirements</dt><dd>8 kg maximum takeoff weight, 18 m/s cruise, 50 to 60 km range, 400 m cruise altitude, short takeoff and landing.</dd></div><div><dt>Configuration</dt><dd>High wing with a 2.8 m span and aspect ratio of 10, chosen for stability, ground clearance and simple construction.</dd></div><div><dt>Performance</dt><dd>Climb, descent and stall behavior studied across altitude.</dd></div><div><dt>Stability</dt><dd>Neutral point and trim analysis showed positive static stability.</dd></div><div><dt>Evaluation</dt><dd>Handling scored with the Cooper&ndash;Harper rating scale and judged acceptable for semi-autonomous inspection.</dd></div></dl></div><div class="lab"><h3>Try it: move the building uphill</h3><svg id="hill" viewBox="0 0 480 210" role="img" aria-label="A building on a mountain slope, with an aircraft above">
+ <path d="M0 150L90 80 150 120 250 40 330 100 400 60 480 110V210H0z" class="far"/><path d="M0 200C120 190 170 150 240 118S390 60 480 34V210H0z" class="near"/>
+ <g class="plane"><path d="M0 0h54l8 5-8 4H8z"/><path d="M22 -3h14v3H22zM2 -10h5l5 10H2z"/></g>
+ <g id="bldg"><path d="M-17 0v-30h34v30z" class="b"/><path d="M-11-24h7v7h-7zM4-24h7v7H4zM-11-12h7v7h-7zM4-12h7V0H4z" class="w"/></g></svg>
+ <label for="alt">Site altitude <output id="alto">5,000 ft</output></label><input type="range" id="alt" min="0" max="10000" step="250" value="5000">
+ <div class="read"><p><b id="af"></b>sensible heat factor</p><p><b id="ac"></b>needed airflow</p><p><b id="ap"></b>more air than sea level</p></div>
+ <p class="note">Same cooling load and temperature difference throughout, starting from 5,000 CFM at sea level.</p></div></div>
+<h3>The same design path</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain"><li style="--i:0"><span>Mission: range, weight, terrain</span><span>Owner's requirements, climate, code</span></li><li style="--i:1"><span>Cruise and climb needs</span><span>Heating and cooling loads</span></li><li style="--i:2"><span>Wing, motor, propeller</span><span>Coils, fans, pumps, ducts</span></li><li style="--i:3"><span>Check across speed and altitude</span><span>Check at part load and altitude</span></li><li style="--i:4"><span>Handling rating</span><span>Comfort and commissioning</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Turned a mission into numbers to design against</td><td>Turning an owner's brief into loads, airflow and ventilation rates</td></tr>
+<tr><td>Balanced weight, range, cost and field length</td><td>Balancing first cost, energy use, noise and space</td></tr>
+<tr><td>Studied performance against altitude</td><td>Air density correction for fans, coils and airflow</td></tr>
+<tr><td>Checked behavior away from the cruise point</td><td>Part-load operation, where most HVAC systems spend most hours</td></tr>
+<tr><td>Used a structured rating scale</td><td>Comfort surveys and functional performance tests</td></tr>
+</tbody></table>
+<div class="gal"><a href="https://sandipgtm.com.np/images/uploads/projects/UAV/UAV_cover.png"><img src="https://sandipgtm.com.np/images/uploads/projects/UAV/UAV_cover.png" alt="" loading="lazy"><span>Bijuli UAV</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/UAV/mission_profile.png"><img src="https://sandipgtm.com.np/images/uploads/projects/UAV/mission_profile.png" alt="" loading="lazy"><span>Mission profile</span></a><a href="https://sandipgtm.com.np/images/uploads/projects/UAV/neutral_point.png"><img src="https://sandipgtm.com.np/images/uploads/projects/UAV/neutral_point.png" alt="" loading="lazy"><span>Neutral point calculation</span></a></div>
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Turn a set of requirements into a sized system, compare options in a clear table, correct equipment selections for altitude, and explain the trade-offs to a client or project manager.</p></div>
+</section>
+<section class="band project" id="daq">
+<header><h2>Lift measurement with data acquisition</h2><p class="meta">Wind tunnel project. NI DAQ, load cell.</p><p class="lead">A sensor, a data logger and a check against theory. This is the core of commissioning, controls and equipment testing.</p></header>
+<div class="cols solo"><div><dl><div><dt>Measure</dt><dd>Integrated a load cell with National Instruments DAQ hardware to measure lift force in a wind tunnel.</dd></div><div><dt>Verify</dt><dd>Compared the readings with CFD. Both agreed on where the wing stalls.</dd></div></dl></div></div>
+<h3>From load cell to commissioning</h3>
+<div class="keys"><span>The project</span><span>The HVAC equivalent</span></div>
+<ol class="chain"><li style="--i:0"><span>Load cell</span><span>Pressure or flow sensor</span></li><li style="--i:1"><span>NI DAQ hardware</span><span>Controller or BAS</span></li><li style="--i:2"><span>Lift force readings</span><span>Trend log</span></li><li style="--i:3"><span>Compare with CFD</span><span>Compare with submittal data</span></li><li style="--i:4"><span>Stall point found</span><span>Fan stall or fault found</span></li></ol>
+<table><thead><tr><th>What I did</th><th>Where it applies in HVAC</th></tr></thead><tbody>
+<tr><td>Connected a sensor to a data logger</td><td>Pressure, temperature, flow and power sensors wired to a controller or BAS</td></tr>
+<tr><td>Compared measurement with prediction</td><td>Functional testing against the design sequence and equipment submittals</td></tr>
+<tr><td>Identified stall from force data</td><td>Recognizing fan stall and surge from unstable flow or pressure</td></tr>
+</tbody></table>
+
+<div class="can"><h3>What I can do for an HVAC team</h3><p>Set up instruments on a test stand or in the field, check that a sensor is reading correctly, and confirm that equipment performs as its data sheet claims.</p></div>
+</section></main>
+<style>
+.skills{background:var(--pale)}.skills li{display:grid;grid-template-columns:3fr 4fr 4fr;gap:6px 28px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}.skills h2{margin-bottom:20px}.skills b{color:var(--head)}.tags{display:flex;flex-wrap:wrap;gap:4px 14px}.tags a{padding:9px 0}
+.end{background:linear-gradient(#0d5063,#14324a);color:#fff}.end h2{color:#fff}.end>p{margin:14px 0 26px;font-size:20px;max-width:56ch}.end dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}.end dt{color:#9fdbe5}.end dd a{color:#fff;font-size:19px;font-weight:600;display:inline-block;padding:6px 0;overflow-wrap:anywhere}.end small{display:block;margin-top:48px;font-size:14px;color:#c4dbe3;max-width:80ch}
+@media(max-width:760px){.skills li,.end dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="skills"><h2>Skills in HVAC terms</h2><ul><li><b>ANSYS Fluent, CFX</b><span>Airflow in rooms, plenums, ducts and fans</span><span class='tags'><a href=#compressor>Compressor</a><a href=#piv>PIV</a></span></li>
+<li><b>ANSYS Mechanical, thermal</b><span>Heat transfer, supports, casings, pressure parts</span><span class='tags'><a href=#chamber>Chamber</a><a href=#piv>PIV</a></span></li>
+<li><b>SolidWorks, CATIA, AutoCAD</b><span>Equipment models, layouts, shop drawings</span><span class='tags'><a href=#chamber>Chamber</a><a href=#compressor>Compressor</a><a href=#piv>PIV</a><a href=#research>Research</a></span></li>
+<li><b>GD&amp;T, BOM, vendor coordination</b><span>Product drawings, equipment schedules, purchasing</span><span class='tags'><a href=#research>Research</a></span></li>
+<li><b>Python, MATLAB</b><span>Sizing tools, energy calculations, trend data</span><span class='tags'><a href=#compressor>Compressor</a><a href=#piv>PIV</a><a href=#research>Research</a></span></li>
+<li><b>Sensors, NI DAQ, LabVIEW</b><span>Test stands, sensor checks, commissioning</span><span class='tags'><a href=#piv>PIV</a><a href=#research>Research</a><a href=#daq>DAQ</a></span></li>
+<li><b>Thermodynamics, heat transfer, fluids</b><span>Loads, coils, psychrometrics, duct and pipe sizing. Also covered by the FE exam</span><span class='tags'><a href=#chamber>Chamber</a><a href=#compressor>Compressor</a><a href=#piv>PIV</a><a href=#research>Research</a><a href=#uav>UAV</a><a href=#daq>DAQ</a></span></li>
+</ul></section>
+<footer class="band end" id="contact"><h2>Let's talk</h2><p>I would welcome the chance to discuss how this work fits your team. I am based in Durham, New Hampshire.</p>
+<dl><div><dt>Email</dt><dd><a href="mailto:sandipgautam787@gmail.com">sandipgautam787@gmail.com</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sg177/">linkedin.com/in/sg177</a></dd></div><div><dt>Website</dt><dd><a href="https://sandipgtm.com.np">sandipgtm.com.np</a></dd></div></dl>
+<small>Project facts are from my own work. Statements marked "in HVAC terms" and the interactive demos are my own conversions, estimates or illustrations. They were not part of the original project scope.</small></footer>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg';
+const css=v=>`var(--${v})`,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+// images: compact link when a file cannot load
+document.querySelectorAll('.gal img').forEach(m=>{const off=()=>{m.parentNode.classList.add('off');m.remove()};if(m.complete&&!m.naturalWidth&&m.currentSrc)off();else m.addEventListener('error',off)});
+// run a frame function only while its element is on screen
+const live=(el,fn)=>{let on=false,last=0;const tick=t=>{if(!on)return;fn(Math.min(.05,(t-last)/1000||.016));last=t;requestAnimationFrame(tick)};
+ if(still)return;const seen=new IntersectionObserver(e=>{const v=e[e.length-1].isIntersecting;if(v&&!on){on=true;last=performance.now();requestAnimationFrame(tick)}else if(!v)on=false});seen.observe(el)};
+// menu highlight
+const links=[...document.querySelectorAll('nav a')].slice(1);
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const y=a.hash==='#'+e.target.id;a.classList.toggle('on',y);if(y){const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.clientWidth/2,behavior:still?'auto':'smooth'})}})}),{rootMargin:'-30% 0px -65% 0px'});
+document.querySelectorAll('section[id],footer[id]').forEach(s=>spy.observe(s));
+
+// ---------- air handler ----------
+const path=document.createElementNS(NS,'path');path.setAttribute('d','M61 330V170Q61 125 100 125H560Q610 125 610 175V340Q610 440 500 450L170 460Q61 460 61 330');
+const L=path.getTotalLength(),N=110,pts=[];
+const lut=Array.from({length:401},(_,i)=>{const p=path.getPointAtLength(L*i/400),q=path.getPointAtLength(Math.min(L,L*i/400+2)),o=path.getPointAtLength(Math.max(0,L*i/400-2)),d=Math.hypot(q.x-o.x,q.y-o.y)||1;
+ const w=p.y>345?58:p.y<200&&p.x>85&&p.x<470?56:p.x<90?17:26;return[p.x,p.y,-(q.y-o.y)/d,(q.x-o.x)/d,w]});
+for(let i=1;i<400;i++){let s=0,n=0;for(let k=-9;k<=9;k++){const a=lut[i+k];if(a){s+=a[4];n++}}lut[i][5]=s/n}lut[0][5]=lut[400][5]=17;
+const blend=(a,b,k)=>`rgb(${a.map((x,i)=>Math.round(x+(b[i]-x)*k))})`,hot=[255,176,130],cold=[125,211,250];
+for(let i=0;i<N;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('r',2.6+i%3*.7);$('pts').append(c);pts.push({c,s:i/N,o:((i*.618)%1)*2-1,v:.85+((i*.37)%1)*.3})}
+let clock=0;const air=dt=>{clock+=dt;for(const p of pts){p.s=(p.s+dt*.075*p.v)%1;const a=lut[Math.round(p.s*400)],x=clamp(a[0]+a[2]*a[5]*p.o,a[1]>335?27:0,692),y=a[1]+a[3]*a[5]*p.o;
+ const k=a[1]<200&&a[0]<290?clamp((a[0]-165)/50,0,1):a[1]>345?clamp((a[0]-90)/480,0,1):a[0]<90?0:1;p.c.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);p.c.setAttribute('fill',blend(hot,cold,k))}
+ let d='';for(let x=0;x<=186;x+=6)d+=(x?'L':'M')+(164+x)+' '+(275-16*Math.sin(x/19-clock*2)*Math.exp(-(186-x)/260)-5*Math.sin(x/6-clock*5)).toFixed(1);$('scr').setAttribute('d',d)};
+air(.01);live($('ahu'),air);
+
+// ---------- small chart helper ----------
+const chart=(id,x0,x1,y0,y1,yt,draw)=>{const s=$(id);const go=()=>{const W=s.clientWidth,H=230,l=44,r=10,t=16,b=34;if(!W)return;const X=v=>l+(v-x0)/(x1-x0)*(W-l-r),Y=v=>H-b-(v-y0)/(y1-y0)*(H-t-b);
+ const line=(f,c,w=3,e='')=>`<path d="${f.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${css(c)}" stroke-width="${w}" ${e}/>`;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=yt.map(v=>`<path d="M${l} ${Y(v)}H${W-r}" stroke="${css('line')}"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end">${v}</text>`).join('')+draw(X,Y,line,W,H)};
+ const size=new ResizeObserver(go);size.observe(s);return go};
+const txt=(x,y,s,c='mid',a='start')=>`<text x="${x}" y="${y}" text-anchor="${a}" style="fill:${css(c)}">${s}</text>`;
+
+// ---------- control loop ----------
+let T=60,S=60,I=0,D=0,hist=Array.from({length:300},()=>[60,60]);
+const step=dt=>{const e=+$('sp').value-S;I=clamp(I+.5*e*dt,-40,40);D*=Math.exp(-dt/6);const u=60+2*e+I;T+=(u+D-T)/4*dt;S+=(T-S)/2*dt};
+const loopDraw=chart('loop',0,60,48,84,[50,60,70,80],(X,Y,line,W,H)=>line(hist.map((h,i)=>[i/5,h[1]]),'warm',2,'stroke-dasharray="6 5"')+line(hist.map((h,i)=>[i/5,clamp(h[0],48,84)]),'teal')+txt(W-10,H-8,'Time','mid','end')+txt(44,H-8,'°F: dashed is the setpoint'));
+const run=n=>{for(let i=0;i<n;i++){for(let k=0;k<4;k++)step(.05);hist.push([S,+$('sp').value]);hist.shift()}};
+D=34;run(200);let acc=0;live($('loop'),dt=>{acc+=dt*20;const n=Math.floor(acc);if(n){acc-=n;run(n);loopDraw()}});
+$('sp').oninput=()=>{$('spo').textContent=$('sp').value+' °F';if(still){run(220);loopDraw()}};$('gust').onclick=()=>{D+=30;if(still){run(150);loopDraw()}};
+
+// ---------- fan ----------
+const rng=(a,b,f)=>Array.from({length:41},(_,i)=>{const x=a+(b-a)*i/40;return[x,f(x)]}).filter(p=>p[1]>=0);
+const fanDraw=chart('fan',0,1.3,0,1.5,[0,.5,1,1.5],(X,Y,line,W,H)=>{const s=$('rpm').value/100;return line(rng(0,1.22,x=>1.3-.3*x*x),'mid',2,'stroke-dasharray="6 5"')+line(rng(0,1.22,x=>1.3*s*s-.3*x*x),'teal',3.5)+line(rng(0,1.2,x=>x*x),'warm')
+ +`<circle cx="${X(1)}" cy="${Y(1)}" r="5" fill="${css('mid')}"/><circle cx="${X(s)}" cy="${Y(s*s)}" r="8" fill="${css('head')}"/>`+txt(X(.03),Y(1.36),'Fan at 100%')+txt(X(1.13),Y(1.39),'Duct system','warm','end')+txt(W-10,H-8,'Airflow (1 = design)','mid','end')+txt(44,H-8,'Up: pressure')});
+const fanSet=()=>{const s=$('rpm').value/100;$('rpmo').textContent=$('rpm').value+'%';$('fq').textContent=(1e4*s).toLocaleString('en-US',{maximumFractionDigits:0})+' CFM';$('fp').textContent=(4*s*s).toFixed(2)+' in.';$('fw').textContent=(9.68*s**3).toFixed(1)+' bhp';fanDraw()};$('rpm').oninput=fanSet;fanSet();
+
+// ---------- plate flow ----------
+const cv=$('flow'),g=cv.getContext('2d');let W=0,H=230,vort=[],tr=[],since=0,sign=1;
+const seed=()=>({x:Math.random()*W,y:Math.random()*H,n:Math.random()*2.5,u:1,v:0});
+const plate=()=>({x:W*.2,y:H*.5,l:Math.min(110,W*.2),a:12*Math.PI/180});
+const vel=(x,y,U)=>{const p=plate();let u=U,v=0;const wx=x-p.x-p.l/2,wy=y-p.y;if(wx>0)u*=1-.45*Math.exp(-(wy*wy)/900)*Math.exp(-wx/(W*.5));
+ const r2=wx*wx+wy*wy;v+=-U*.5*Math.exp(-r2/5000)*Math.sign(-wy||1);for(const q of vort){const dx=x-q.x,dy=y-q.y,k=q.g*U*(1-Math.exp(-(dx*dx+dy*dy)/420))/(dx*dx+dy*dy+1);u+=-k*dy;v+=k*dx}return[u,v]};
+const flowStep=dt=>{const U=40+$('v').value*.7,p=plate();since+=U*dt;if(since>62){since=0;sign=-sign;vort.push({x:p.x+p.l,y:p.y+sign*15,g:sign*-19})}
+ for(const q of vort){q.x+=U*.78*dt;q.y+=Math.sign(q.y-H/2)*U*.03*dt}vort=vort.filter(q=>q.x<W+60);
+ for(const t of tr){const[u,v]=vel(t.x,t.y,U);t.u=u;t.v=v;t.x+=u*dt;t.y+=v*dt;t.n-=dt;if(t.n<0){Object.assign(t,seed(),{n:2.5});[t.u,t.v]=vel(t.x,t.y,U)}if(t.x>W+5||t.y<-10||t.y>H+10||t.x<-20){t.x=-Math.random()*20;t.y=Math.random()*H}}};
+const flowDraw=()=>{const U=40+$('v').value*.7,p=plate();g.clearRect(0,0,W,H);g.lineWidth=1.8;g.lineCap='round';for(const t of tr){const m=Math.hypot(t.u,t.v)/U;g.strokeStyle=m>1.12?'#ffb082':m<.8?'#5b8ea3':'#a8e4ef';g.beginPath();g.moveTo(t.x,t.y);g.lineTo(t.x-t.u/U*9,t.y-t.v/U*9);g.stroke()}
+ g.lineWidth=7;g.strokeStyle='#fff';g.beginPath();g.moveTo(p.x,p.y-Math.sin(p.a)*p.l/2);g.lineTo(p.x+Math.cos(p.a)*p.l,p.y+Math.sin(p.a)*p.l/2);g.stroke()};
+const flowSize=new ResizeObserver(()=>{const w=cv.clientWidth;if(!w||w===W)return;W=w;const d=Math.min(2,devicePixelRatio||1);cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);vort=[];tr=Array.from({length:Math.round(W*.9)},seed);for(let i=0;i<500;i++)flowStep(.016);flowDraw()});flowSize.observe(cv);
+live(cv,dt=>{if(W){flowStep(dt);flowDraw()}});
+const vSet=()=>{const f=+$('v').value,re=f*.00508*.15/1.51e-5;$('vo').textContent=f+' fpm';$('re').textContent=(Math.round(re/50)*50).toLocaleString('en-US');$('rr').textContent=re<1950?'Below':re>10150?'Above':'Inside'};$('v').oninput=vSet;vSet();
+
+// ---------- trend ----------
+let z=7;const rnd=()=>(z=z*16807%2147483647)/2147483647,raw=Array.from({length:240},(_,i)=>55+3*Math.sin(i/40*2*Math.PI)+(rnd()+rnd()+rnd()-1.5)*5);
+const trendDraw=chart('trend',0,239,45,65,[45,55,65],(X,Y,line,W,H)=>{const n=+$('win').value,h=(n-1)/2,m=raw.map((_,i)=>{const a=raw.slice(Math.max(0,i-h),i+h+1);return[i,a.reduce((p,q)=>p+q)/a.length]});return line(raw.map((v,i)=>[i,v]),n>1?'line':'teal',1.6)+(n>1?line(m,'warm',3.5):'')+txt(W-10,H-8,'Time','mid','end')+txt(44,H-8,'Supply air, °F')});
+const winSet=()=>{const n=+$('win').value;$('wino').textContent=n;$('tell').textContent=n<5?'Looks like random sensor noise. Average more readings.':n<11?'A pattern is starting to appear.':'A steady swing up and down: the control loop is hunting. Check the valve and the loop tuning.';trendDraw()};$('win').oninput=winSet;winSet();
+
+// ---------- altitude ----------
+const altSet=()=>{const h=+$('alt').value,r=(1-6.8754e-6*h)**5.2559,k=h/10000,x=60+k*370,c=[[0,200],[60,193],[120,177],[180,149],[240,118],[320,85],[400,58],[480,34]];let y=200;for(let i=1;i<c.length;i++)if(x<=c[i][0]){const a=c[i-1],b=c[i];y=a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0]);break}
+ $('bldg').setAttribute('transform',`translate(${x} ${y+6})`);$('alto').textContent=h.toLocaleString('en-US')+' ft';$('af').textContent=(1.08*r).toFixed(2);$('ac').textContent=(Math.round(500/r)*10).toLocaleString('en-US')+' CFM';$('ap').textContent=Math.round((1/r-1)*100)+'%'};$('alt').oninput=altSet;altSet();
+}
+</script></body></html>
