@@ -94,7 +94,7 @@ table{border-collapse:collapse;width:100%;table-layout:fixed}th{text-align:left;
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}.duo div:nth-child(odd):last-child{grid-column:1/-1}
 .sw2{display:flex;flex-wrap:wrap;gap:10px}.sw2 button[aria-pressed=true]{background:var(--teal);color:var(--bg)}#cam{height:auto;aspect-ratio:2/1}
 .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px}.slots:not(:has(figure:not([hidden]))){display:none}figure{margin:0}figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:4px}figcaption{font-size:15px;color:var(--mid);margin-top:8px}
-.ways li{display:grid;grid-template-columns:7fr 4fr;gap:4px 28px;padding:14px 0;border-bottom:1px solid var(--line)}.ways b{color:var(--head)}.less{margin-top:28px}
+.ways li>span:last-child{color:var(--teal);font-weight:500}.ways li{display:grid;grid-template-columns:5fr 4fr 2fr;gap:4px 28px;padding:14px 0;border-bottom:1px solid var(--line)}.ways b{color:var(--head)}.less{margin-top:28px}
 @media(max-width:820px){.sum,.duo,.ways li{grid-template-columns:minmax(0,1fr)}#rig text{font-size:27px}}
 </style>
 <section class="band project" id="research">
@@ -113,7 +113,7 @@ table{border-collapse:collapse;width:100%;table-layout:fixed}th{text-align:left;
 <g stroke="#cfe6ec" stroke-width="1.8" fill="none"><path d="M60 330l84 84M262 330l30 58M330 246l126 114M640 330v32M298 516h52"/></g>
 <text x="496" y="37">Camera</text><text x="20" y="322">Wings</text><text x="200" y="322">Vortex pair</text><text x="370" y="236" text-anchor="end">Dimples and striations</text><text x="718" y="322" text-anchor="end">Water surface</text><text x="290" y="526" text-anchor="end">Pattern</text><text x="146" y="491">Flow</text></svg>
 <p class="note">Simplified from my experimental setup figure. Side view, not to scale.</p></div>
-<dl><div><dt>Measured</dt><dd>Surface shape with synthetic schlieren, flow below with PIV and dye, and surface temperature with a thermal camera.</dd></div><div><dt>Built</dt><dd>Test rigs designed in SolidWorks and made by CNC machining, laser cutting and 3D printing.</dd></div><div><dt>Analyzed</dt><dd>Large, noisy datasets in MATLAB, using POD and SPOD to find the main patterns.</dd></div><div><dt>Presented</dt><dd>Five presentations at national and international conferences.</dd></div><div><dt>Funded by</dt><dd>Air Force Office of Scientific Research.</dd></div></dl></div>
+<dl><div><dt>Measured</dt><dd>Surface shape with synthetic schlieren, flow below with PIV and dye, and surface temperature with a thermal camera.</dd></div><div><dt>Built</dt><dd>Test rigs designed in SolidWorks and made by CNC machining, laser cutting and 3D printing.</dd></div><div><dt>Analyzed</dt><dd>Large, noisy datasets in MATLAB, using POD and SPOD to find the main patterns.</dd></div><div><dt>Presented</dt><dd>Five conference and symposium presentations, including two APS Division of Fluid Dynamics meetings.</dd></div><div><dt>Funded by</dt><dd>Air Force Office of Scientific Research.</dd></div></dl></div>
 <details class="more" id="full"><summary><span class="show">See the full research</span><span class="hide">Show less</span></summary>
 <ul class="jump"><li><a href="#surface">Surface and vortices</a></li><li><a href="#rigs">Test rigs</a></li><li><a href="#thermal">Thermal imaging</a></li><li><a href="#flume">Flume troubleshooting</a></li><li><a href="#data">Data analysis</a></li><li><a href="#talks">Conferences</a></li></ul>
 <!-- Photos: save each file under images/research/ with the name in data-src. A photo stays hidden until its file exists. -->
@@ -127,10 +127,11 @@ table{border-collapse:collapse;width:100%;table-layout:fixed}th{text-align:left;
 <tr><td>Large dataset analysis in MATLAB</td><td>BAS trend review, fault detection, energy model calibration</td></tr>
 <tr><td>Weekly reporting and test campaign planning</td><td>Commissioning plans, issue logs, client updates</td></tr>
 </tbody></table><div class="can"><h4>What I can do for an HVAC team</h4><p>Take months of building or test data and find what is wrong: simultaneous heating and cooling, a stuck valve, a hunting control loop, or a sensor that has drifted. Then write it up so the owner can act on it.</p></div></div>
-<div class="part" id="talks"><header><h3>Five conference presentations</h3><p class="lead">I presented this research at national and international conferences through talks, posters and interactive sessions. In HVAC, the same skill goes into client meetings, design reviews and reports.</p></header><ul class="ways"><li><b>Young Coastal Scientists and Engineers Conference, Americas 2026</b><span>Poster</span></li>
-<!-- TODO: add the other four, one line each:
-<li><b>Conference name, year</b><span>Talk, poster or interactive session</span></li>
---></ul></div>
+<div class="part" id="talks"><header><h3>Five conference presentations</h3><p class="lead">I presented this research at conferences and symposia through a talk, an interactive session and posters. In HVAC, the same skill goes into client meetings, design reviews and reports.</p></header><ul class="ways"><li><b>Spatial Evolution of the Signature of 3D Counter-Rotating Vortex Pairs at the Free Surface</b><span>79th Annual Meeting of the APS Division of Fluid Dynamics, 2026</span><span>Oral presentation</span></li>
+<li><b>Surface Signatures of Vortex Structures in Shallow-Water Environments</b><span>Young Coastal Scientists and Engineers Conference &ndash; Americas, 2026</span><span>Poster</span></li>
+<li><b>Spatially-Resolved Free-Surface Signatures of Submerged Counter-Rotating Vortex Pairs</b><span>78th Annual Meeting of the APS Division of Fluid Dynamics, 2025</span><span>Interactive session: oral and e-poster</span></li>
+<li><b>Free-Surface Response to Counter-Rotating Vortex Pairs</b><span>Rocky Mountain Fluid Mechanics Research Symposium, 2025</span><span>Poster</span></li>
+<li><b>Free Surface Signature of the Counter-Rotating Vortex Pairs in Ocean</b><span>UNH SMSOE Research Symposium, 2025</span><span>Poster</span></li></ul><p class="note">All with co-authors T. Mandel, D. Nelson and S. Morris.</p></div>
 <button type="button" class="less" id="less">Show less</button></details>
 </section>
 <section class="band project" id="chamber">
